@@ -2,9 +2,9 @@ The [Logbook entry: Departure](https://github.com/PoseiDAT/schemas/blob/master/s
 
 These are the codes and their meaning:
 
-* STE: Steaming
 * FIS: Fishing
 * GUD: Guardship duty
 * OTH: Other
 * SCR: Scientific research
+* STE: Steaming
 * TST: Testing engines
