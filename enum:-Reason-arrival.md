@@ -1,0 +1,12 @@
+These are the codes and their meaning:
+
+* **ECY**:  Emergency
+* **GRD**:  Vessels grounded and called by the authorities
+* **LAN**:  Landing
+* **OTH**:  Other
+* **REF**:  Refueling
+* **REP**:  Repair
+* **RES**:  Rest
+* **SCR**:  Return for Scientific Research
+* **SHE**:  Sheltering
+* **TRA**:  Transhipment
